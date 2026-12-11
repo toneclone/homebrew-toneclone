@@ -5,21 +5,21 @@
 class Toneclone < Formula
   desc "AI-powered writing assistance from the command line"
   homepage "https://github.com/toneclone/cli"
-  version "1.2.1"
+  version "1.2.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/toneclone/cli/releases/download/v1.2.1/toneclone_darwin_amd64.tar.gz"
-      sha256 "d6dcf039c070e9a2e5b5cf2f0b72b30c2177fb4a5c5533e6711ec16d07af6262"
+      url "https://github.com/toneclone/cli/releases/download/v1.2.2/toneclone_darwin_amd64.tar.gz"
+      sha256 "0f073abb237172738f2e0261160a01a032cf17754f73d279901b03a92382652c"
 
       define_method(:install) do
         bin.install "toneclone"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/toneclone/cli/releases/download/v1.2.1/toneclone_darwin_arm64.tar.gz"
-      sha256 "cdc09ca5e8630db57aeb6caa2583bf2a617b7c37666eeacb51ada294e0132c69"
+      url "https://github.com/toneclone/cli/releases/download/v1.2.2/toneclone_darwin_arm64.tar.gz"
+      sha256 "f50c0cff851cbdec5e5869b7d26d23727c4fbad9e045d2d4a6c5285e720ee17c"
 
       define_method(:install) do
         bin.install "toneclone"
@@ -29,15 +29,15 @@ class Toneclone < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/toneclone/cli/releases/download/v1.2.1/toneclone_linux_amd64.tar.gz"
-      sha256 "80485daf187f4fb4069e52d103d84f9e3884dc769098dd5de06d8e5bfeb11482"
+      url "https://github.com/toneclone/cli/releases/download/v1.2.2/toneclone_linux_amd64.tar.gz"
+      sha256 "231c92dfeef580298bf7b9a897a187b6040d6a8109bef15d306db5a2dd0f5baf"
       define_method(:install) do
         bin.install "toneclone"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/toneclone/cli/releases/download/v1.2.1/toneclone_linux_arm64.tar.gz"
-      sha256 "ebf63030b4703fbf1a9e4afa996bafe2f9b567f1553fb6e6a503caec1f83dd21"
+      url "https://github.com/toneclone/cli/releases/download/v1.2.2/toneclone_linux_arm64.tar.gz"
+      sha256 "3be9d65511765460cd663dd25d99f9bfa3bda42f0ca6bf5613dd3d67736025ff"
       define_method(:install) do
         bin.install "toneclone"
       end
